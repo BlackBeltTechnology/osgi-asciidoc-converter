@@ -65,13 +65,13 @@ osgi-asciidoc-converter/
 - **OSGi R6** — Component model (`org.osgi.core`, `osgi.cmpn`, `org.osgi.annotation` all at 6.0.0)
 - **Apache Karaf 4.4.7** — OSGi container runtime with feature-based deployment
 - **Apache Felix maven-bundle-plugin 6.0.0** — Generates OSGi bundle manifests
-- **Lombok 1.18.34** — `@Slf4j` and boilerplate reduction
+- **Lombok 1.18.48** — `@Slf4j` and boilerplate reduction
 
 ### Build & Quality
 - **Maven 3.9.4+** with wrapper (`./mvnw`); JVM configured with 2GB heap in `.mvn/jvm.config`
 - **JUnit 5** (Jupiter 5.6.2) for unit tests, **JUnit 4** with **PAX Exam 4.13.5** for integration tests
-- **Mockito 3.0.0** and **Hamcrest 2.1** for test assertions
-- **JaCoCo 0.8.12** for code coverage (Sonar integration)
+- **Mockito 5.25.0** and **Hamcrest 2.1** for test assertions
+- **JaCoCo 0.8.16** for code coverage (Sonar integration)
 - **Flatten Maven Plugin 1.2.7** for CI-friendly `${revision}` versioning
 
 ## Build Commands
