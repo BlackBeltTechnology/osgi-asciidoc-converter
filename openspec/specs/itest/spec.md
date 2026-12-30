@@ -17,7 +17,7 @@ Integration tests that validate the AsciiDoc converter works correctly inside a 
 The PAX Exam test SHALL successfully inject the `org.asciidoctor.Asciidoctor` service after the `asciidoc-converter` Karaf feature is deployed.
 
 #### Scenario: Service injection
-- **GIVEN** a Karaf 4.4.7 container provisioned with the `asciidoc-converter` feature
+- **GIVEN** a Karaf 4.5.1 container provisioned with the `asciidoc-converter` feature
 - **WHEN** the `AsciidocConverterITest` class is instantiated by PAX Exam
 - **THEN** the `@Inject Asciidoctor asciidoctor` field SHALL be non-null within the 30-second service timeout
 
