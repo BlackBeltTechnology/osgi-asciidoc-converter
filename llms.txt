@@ -5,7 +5,7 @@
 Key facts:
 - Java 21, Maven 3.9.4+ multi-module project (4 modules)
 - AsciidoctorJ 2.5.2 with JRuby 9.2.19.0 for Ruby runtime in OSGi
-- Deploys as a Karaf 4.4.7 feature with Declarative Services
+- Deploys as a Karaf 4.5.1 feature with Declarative Services
 - Uses OSGi R6 component model with Apache Felix maven-bundle-plugin
 - Integration tests via PAX Exam spinning up real Karaf containers
 - License: Apache 2.0
