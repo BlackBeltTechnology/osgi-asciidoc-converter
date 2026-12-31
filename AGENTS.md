@@ -55,7 +55,7 @@ osgi-asciidoc-converter/
 | Module | Type | Purpose |
 |--------|------|---------|
 | `osgi-asciidoc-converter-karaf-features/` | Karaf Feature | Generates `feature.xml` descriptor that bundles `scr` (prerequisite), `jruby-complete`, API, and impl for Karaf deployment |
-| `osgi-asciidoc-converter-itest/` | JAR (test) | PAX Exam integration tests that spin up a real Karaf 4.4.7 container, deploy the feature, inject the `Asciidoctor` service, and verify PDF generation with custom themes |
+| `osgi-asciidoc-converter-itest/` | JAR (test) | PAX Exam integration tests that spin up a real Karaf 4.5.1 container, deploy the feature, inject the `Asciidoctor` service, and verify PDF generation with custom themes |
 
 ## Technology Stack
 
@@ -63,7 +63,7 @@ osgi-asciidoc-converter/
 - **AsciidoctorJ 2.5.2** — Java binding for Asciidoctor (Ruby-based document converter)
 - **JRuby 9.2.19.0** — Ruby runtime for JVM; uses `OSGiScriptingContainer` for classloader isolation
 - **OSGi R6** — Component model (`org.osgi.core`, `osgi.cmpn`, `org.osgi.annotation` all at 6.0.0)
-- **Apache Karaf 4.4.7** — OSGi container runtime with feature-based deployment
+- **Apache Karaf 4.5.1** — OSGi container runtime with feature-based deployment
 - **Apache Felix maven-bundle-plugin 6.0.0** — Generates OSGi bundle manifests
 - **Lombok 1.18.48** — `@Slf4j` and boilerplate reduction
 
