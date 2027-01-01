@@ -1,0 +1,10 @@
+[
+  {
+    "path": "osgi-asciidoc-converter-impl/src/main/resources",
+    "reason": "Empty markers that JRuby needs"
+  },
+  {
+    "path": "osgi-asciidoc-converter-itest/src/test/resources",
+    "reason": "Test data: input or expected output that tests read or compare"
+  }
+]
